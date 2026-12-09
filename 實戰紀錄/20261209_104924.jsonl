@@ -1,0 +1,21 @@
+{"t": 1796784564.93, "event": "start", "policy": "第二代 (會記牌、能出順子同花)", "hand": ["H6", "H5", "H4", "CA", "CJ", "CK", "CQ", "H8", "D4", "HK", "D2", "C4", "SK"], "first": 1}
+{"t": 1796784571.64, "event": "play", "player": 1, "cards": ["C3", "CT", "DT", "H3", "HT"], "left": 8}
+{"t": 1796784602.32, "event": "play", "player": 2, "cards": ["DJ", "DQ", "HJ", "HQ", "SQ"], "left": 8}
+{"t": 1796784609.64, "event": "pass", "player": 3}
+{"t": 1796784614.8, "event": "play", "player": 0, "cards": ["C4", "CK", "H4", "HK", "SK"], "left": 8}
+{"t": 1796784697.86, "event": "pass", "player": 1}
+{"t": 1796784699.21, "event": "pass", "player": 2}
+{"t": 1796784700.79, "event": "pass", "player": 3}
+{"t": 1796784700.79, "event": "new_round", "player": 0}
+{"t": 1796784705.82, "event": "play", "player": 0, "cards": ["D4"], "left": 7}
+{"t": 1796784735.58, "event": "play", "player": 1, "cards": ["C2"], "left": 7}
+{"t": 1796784737.98, "event": "pass", "player": 2}
+{"t": 1796784738.96, "event": "pass", "player": 3}
+{"t": 1796784743.99, "event": "play", "player": 0, "cards": ["D2"], "left": 6}
+{"t": 1796784767.69, "event": "play", "player": 1, "cards": ["D5", "D6", "D7", "D8", "D9"], "left": 2}
+{"t": 1796784775.87, "event": "pass", "player": 2}
+{"t": 1796784776.8, "event": "pass", "player": 3}
+{"t": 1796784781.83, "event": "pass", "player": 0}
+{"t": 1796784781.83, "event": "new_round", "player": 1}
+{"t": 1796784785.71, "event": "play", "player": 1, "cards": ["DA", "HA"], "left": 0}
+{"t": 1796784785.71, "event": "win", "player": 1, "reads": 20, "skipped": 0}
