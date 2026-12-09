@@ -1,0 +1,3 @@
+{"t": 1796784434.31, "event": "start", "policy": "第二代 (會記牌、能出順子同花)", "hand": ["H6", "H5", "H4", "CA", "CJ", "CK", "CQ", "H8", "D4", "HK", "D2", "C4", "SK"], "first": 1}
+{"t": 1796784441.88, "event": "play", "player": 1, "cards": ["C3", "H3"], "left": 11}
+{"t": 1796784493.71, "event": "play", "player": 2, "cards": ["CT", "DT"], "left": 11}
